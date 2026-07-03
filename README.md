@@ -42,14 +42,6 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-## GitHub Ready Cleanup
-
-This repository is configured for GitHub by excluding generated artifacts and local environment files.
-
-- `.gitignore` excludes `library.db`, `__pycache__/`, `.venv/`, editor folders, and common OS files.
-- Do not commit `library.db` or any generated cache files.
-- Keep only source code and dataset CSV files in the repo.
-
 ## Seed the Database
 
 The seeder uses the repository's primary local dataset files and inserts 500 books plus 500 DVDs in batch transactions.
